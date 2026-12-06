@@ -1,0 +1,7 @@
+our authentication request worked successfully.
+Detail	Result
+Method	POST
+Endpoint	/auth
+Status	200 OK
+Response	Token generated
+Result	Passed
