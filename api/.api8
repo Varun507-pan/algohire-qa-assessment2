@@ -1,0 +1,13 @@
+### API Test 8 – Update Booking (PUT)
+
+- **Endpoint:** `/booking/248`
+- **Method:** PUT
+- **Status:** PASS
+- **Expected Result:** Booking details should be updated successfully.
+- **Actual Result:** Booking was successfully updated with the new details.
+- **HTTP Status Code:** 200 OK
+- **Updated First Name:** VarunUpdated
+- **Updated Price:** 750
+- **Additional Needs:** Lunch
+
+**Conclusion:** The PUT API successfully updated the existing booking and returned the updated booking details.
