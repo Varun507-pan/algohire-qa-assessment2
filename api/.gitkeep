@@ -1,1 +1,6 @@
-
+my screenshot confirms:
+- Method: GET
+- Endpoint: /ping
+- Status: 201 Created
+- Response: Created
+- Response time: 684 ms
