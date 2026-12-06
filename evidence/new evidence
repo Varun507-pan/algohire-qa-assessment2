@@ -1,0 +1,9 @@
+Observation – Adult and Children Options
+- Area: Booking
+- Observation: Adult and children options are not available on the booking page.
+- Expected Result: Users should be able to select the number of adults and children while making a booking.
+- Actual Result: No options to select adults or children are displayed.
+- Status: Improvement
+- Heuristic: Functionality / Usability
+- Severity: Low (provisional)
+- Priority: P2 (provisional)
