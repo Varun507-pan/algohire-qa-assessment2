@@ -1,0 +1,17 @@
+### API Test 14 – Create Booking with Invalid Date Format
+
+- **Test ID:** API-14
+- **Method:** POST
+- **Endpoint:** `/booking`
+- **Test Type:** Negative / Input Validation
+- **Input Check-in:** `INVALID-DATE`
+- **Input Check-out:** `WRONG-DATE`
+- **Expected Result:** API should reject invalid date formats.
+- **Expected Status:** 4xx Client Error
+- **Actual Status:** 200 OK
+- **Booking ID:** 1391
+- **Actual Check-in:** `0NaN-an-an`
+- **Actual Check-out:** `0NaN-an-an`
+- **Result:** FAIL
+
+**Conclusion:** The API accepted invalid date values and created a booking with malformed date data. This indicates a date-validation weakness.
