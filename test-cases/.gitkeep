@@ -1,1 +1,380 @@
 
+# Shady Meadows B&B – Admin Panel Testing
+
+**Project:** Restful Booker Platform Demo  
+**Application:** Shady Meadows B&B  
+**Testing Type:** Functional Testing, Validation Testing, UI/UX Testing, Security Testing  
+**Environment:** Web Application  
+**Tested By:** varun dev
+**Date:** 06/12/2026
+
+---
+
+## MODULE 1: ROOMS MANAGEMENT
+
+### TC_001 – Verify duplicate room number validation
+
+**Test Scenario:** Check whether the system prevents creating rooms with an already existing room number.
+
+**Precondition:** Admin must be logged in.
+
+**Test Steps:**
+1. Navigate to the Admin Panel.
+2. Click on Rooms.
+3. Enter an existing room number (e.g., 102).
+4. Select a room type.
+5. Enter the price and other required details.
+6. Click the Create button.
+
+**Expected Result:** The system should prevent duplicate room creation and display an appropriate error message such as "Room number already exists."
+
+**Actual Result:** The system allows the creation of duplicate room numbers.
+
+**Status:** FAIL
+
+---
+
+### TC_002 – Verify room number field accepts only numeric values
+
+**Test Scenario:** Check whether the room number field rejects alphabetic and special characters.
+
+**Test Steps:**
+1. Navigate to Admin Panel → Rooms.
+2. Enter alphabetic characters (e.g., ABC) in the Room Number field.
+3. Fill in the remaining room details.
+4. Click Create.
+
+**Expected Result:** The room number field should accept only valid numeric values. The system should reject alphabetic and special characters and display a validation error.
+
+**Actual Result:** The system allows alphabetic characters and creates a room.
+
+**Status:** FAIL
+
+---
+
+### TC_003 – Verify room creation without selecting amenities
+
+**Test Scenario:** Check whether the system allows room creation without selecting any amenities.
+
+**Test Steps:**
+1. Navigate to Admin Panel → Rooms.
+2. Enter a valid room number.
+3. Select a room type.
+4. Enter a valid price.
+5. Do not select any amenities.
+6. Click Create.
+
+**Expected Result:** The system should validate the amenities field and display an appropriate error message if at least one amenity is mandatory.
+
+**Actual Result:** The system allows room creation without selecting any amenities.
+
+**Status:** FAIL
+
+---
+
+## MODULE 2: REPORT / BOOKING CALENDAR
+
+### TC_004 – Verify Today button functionality
+
+**Test Scenario:** Check whether clicking the Today button navigates the calendar to the current date.
+
+**Test Steps:**
+1. Log in to the Admin Panel.
+2. Navigate to Report.
+3. Move the calendar to a previous or future month.
+4. Click the Today button.
+
+**Expected Result:** The calendar should navigate to the current date and display the correct current month, day, and today's booking information.
+
+**Actual Result:** Clicking Today does not display or navigate to today's date correctly.
+
+**Status:** FAIL
+
+---
+
+### TC_005 – Verify booking persistence after refreshing the calendar
+
+**Test Scenario:** Check whether existing bookings remain visible after refreshing the calendar page.
+
+**Precondition:** At least one booking must exist.
+
+**Test Steps:**
+1. Log in to the Admin Panel.
+2. Navigate to Report / Booking Calendar.
+3. Verify that existing bookings are displayed.
+4. Refresh the browser page.
+5. Navigate back to the calendar if required.
+6. Check whether the existing bookings are displayed.
+
+**Expected Result:** All previously saved bookings should remain visible on the calendar after refreshing the page.
+
+**Actual Result:** Existing bookings disappear from the calendar after refreshing the page.
+
+**Status:** FAIL
+
+---
+
+## MODULE 3: BRANDING
+
+### TC_006 – Verify B&B name update functionality
+
+**Test Scenario:** Check whether the updated B&B name is saved successfully.
+
+**Test Steps:**
+1. Log in to the Admin Panel.
+2. Navigate to Branding.
+3. Locate the B&B Name field.
+4. Change the existing name to a new name.
+5. Click Submit.
+6. Refresh the page.
+7. Check whether the updated name is displayed.
+8. Visit the Front Page and verify the name.
+
+**Expected Result:** The updated B&B name should be saved successfully and displayed on the admin panel and front page.
+
+**Actual Result:** Changes to the B&B name are not reflected after clicking Submit.
+
+**Status:** FAIL
+
+---
+
+### TC_007 – Verify logo path update functionality
+
+**Test Scenario:** Check whether the system saves and displays an updated logo.
+
+**Test Steps:**
+1. Log in to the Admin Panel.
+2. Navigate to Branding.
+3. Locate the Logo Path field.
+4. Enter a valid logo image path.
+5. Click Submit.
+6. Refresh the page.
+7. Visit the Front Page.
+8. Verify whether the updated logo is displayed.
+
+**Expected Result:** The new logo path should be saved, and the updated logo should appear correctly on the website.
+
+**Actual Result:** The updated logo path does not work, and the logo is not updated.
+
+**Status:** FAIL
+
+---
+
+### TC_008 – Verify Branding Submit button functionality
+
+**Test Scenario:** Check whether the Submit button saves all branding changes.
+
+**Test Steps:**
+1. Navigate to Admin Panel → Branding.
+2. Modify the B&B name.
+3. Modify the logo path.
+4. Update other available branding details.
+5. Click Submit.
+6. Refresh the page.
+
+**Expected Result:** All valid changes should be saved successfully. The system should display a success confirmation message.
+
+**Actual Result:** The Submit button appears not to save the branding changes.
+
+**Status:** FAIL
+
+---
+
+### TC_009 – Verify validation and error messages in the Branding module
+
+**Test Scenario:** Check whether the system displays appropriate error messages when invalid information is entered.
+
+**Test Steps:**
+1. Navigate to Admin Panel → Branding.
+2. Enter invalid information in the available fields.
+3. Enter an invalid logo path.
+4. Click Submit.
+5. Observe the system response.
+
+**Expected Result:** The system should validate the entered information and display clear error messages explaining what needs to be corrected. It should not silently accept invalid data.
+
+**Actual Result:** The application does not display appropriate error messages when incorrect information is entered.
+
+**Status:** FAIL
+
+---
+
+## MODULE 4: MESSAGES
+
+### TC_010 – Verify message details and readability
+
+**Test Scenario:** Check whether admin can easily view and understand received messages.
+
+**Test Steps:**
+1. Log in to the Admin Panel.
+2. Navigate to Messages.
+3. View the list of received messages.
+4. Select a message.
+5. Check whether the sender details, subject, and message content are displayed clearly.
+
+**Expected Result:** Admin should be able to view the complete message details in a clean, organized, and user-friendly interface.
+
+**Actual Result:** The current message interface needs improvement in terms of presentation and usability.
+
+**Status:** NEEDS IMPROVEMENT
+
+---
+
+### TC_011 – Verify message interface transitions and user experience
+
+**Test Scenario:** Check the smoothness and consistency of message-related UI interactions.
+
+**Test Steps:**
+1. Navigate to Admin Panel → Messages.
+2. Open a message.
+3. Navigate back to the message list.
+4. Delete a message.
+5. Observe the transitions and interface behavior.
+
+**Expected Result:**
+- Smooth transitions when opening and closing messages.
+- Clear visual indication of selected messages.
+- Confirmation before deleting messages.
+- Clear unread and read message indicators.
+- Responsive layout across different screen sizes.
+- Consistent spacing, typography, and button styling.
+
+**Actual Result:** The current message UI needs visual and interaction improvements.
+
+**Status:** NEEDS IMPROVEMENT
+
+---
+
+## MODULE 5: LOGIN, LOGOUT & SECURITY
+
+### TC_012 – Verify browser Back button after logout
+
+**Test Scenario:** Check whether an admin can access protected pages using the browser Back button after logging out.
+
+**Test Steps:**
+1. Log in to the Admin Panel.
+2. Navigate to any admin page.
+3. Click Logout.
+4. After logout, press the browser Back button.
+5. Check whether the admin dashboard is accessible.
+
+**Expected Result:** The system should prevent access to protected admin pages after logout. The user should be redirected to the login page.
+
+**Actual Result:** Pressing the browser Back button after logout allows the previous admin page to appear again.
+
+**Status:** FAIL
+
+---
+
+### TC_013 – Verify admin password change functionality
+
+**Test Scenario:** Check whether an admin can change a temporary password to a personal password.
+
+**Test Steps:**
+1. Log in using the temporary admin password.
+2. Check whether the system provides an option to change the password.
+3. Enter the current temporary password.
+4. Enter a new password.
+5. Confirm the new password.
+6. Submit the changes.
+7. Log out.
+8. Try logging in using the new password.
+
+**Expected Result:**
+- The system should provide an option to change the temporary password.
+- The new password should meet the password security requirements.
+- The system should save the new password securely.
+- The old temporary password should no longer work after a successful change.
+
+**Actual Result:** There is no proper option to create a personal admin password after using the temporary password.
+
+**Status:** FAIL
+
+---
+
+### TC_014 – Verify unauthorized access to Admin Panel
+
+**Test Scenario:** Check whether unauthorized users can access the Admin Panel without valid authentication.
+
+**Test Steps:**
+1. Log out of the Admin Panel.
+2. Copy the URL of an admin page.
+3. Open a new browser tab or private browsing window.
+4. Paste the admin page URL.
+5. Try accessing the page without logging in.
+
+**Expected Result:** The system should redirect unauthorized users to the login page. All admin pages and sensitive information should be accessible only to authenticated users.
+
+**Actual Result:** The current application appears to allow unauthorized access to admin pages.
+
+**Status:** FAIL
+
+---
+
+### TC_015 – Verify admin session when navigating between Front Page and Admin Panel
+
+**Test Scenario:** Check whether the admin session remains active when navigating between the Front Page and Admin Panel.
+
+**Test Steps:**
+1. Log in to the Admin Panel.
+2. Navigate to the Front Page using the Front Page link.
+3. Try navigating back to the Admin Panel.
+4. Check whether the admin session is still active.
+5. Repeat the navigation process several times.
+
+**Expected Result:** The admin should remain logged in while navigating between the Front Page and Admin Panel, as long as the session is valid and the user has not logged out.
+
+**Actual Result:** Sometimes the admin gets logged out when navigating from the Front Page back to the Admin Panel.
+
+**Status:** FAIL
+
+---
+
+## MODULE 6: GENERAL APPLICATION VALIDATION
+
+### TC_016 – Verify error handling across admin modules
+
+**Test Scenario:** Check whether the application displays proper validation and error messages throughout the Admin Panel.
+
+**Test Steps:**
+1. Navigate to Rooms.
+2. Enter invalid room information and submit.
+3. Navigate to Branding.
+4. Enter invalid branding information and submit.
+5. Navigate to other admin modules.
+6. Observe the system response whenever invalid data is submitted.
+
+**Expected Result:**
+- Appropriate validation messages should be displayed.
+- Error messages should explain the issue clearly.
+- Invalid data should not be saved.
+- Successful actions should display confirmation messages.
+- The application should not fail silently.
+
+**Actual Result:** The application does not consistently display error messages when incorrect information is entered.
+
+**Status:** FAIL
+
+---
+
+# ADDITIONAL UI/UX IMPROVEMENT SUGGESTIONS
+
+1. **Rooms:** Improve form validation, highlight mandatory fields, and display success/error notifications.
+2. **Booking Calendar:** Highlight today's date clearly and improve booking visibility.
+3. **Branding:** Add a live preview for the B&B name and logo before saving.
+4. **Messages:** Introduce a modern message layout with a message preview panel, unread indicators, smooth transitions, and delete confirmation.
+5. **Login & Security:** Improve the login page, provide a change-password feature, and add secure session handling.
+6. **Overall Admin Panel:** Use consistent buttons, spacing, typography, loading indicators, toast notifications, and responsive layouts.
+
+---
+
+# SUMMARY
+
+**Total Test Cases: 16**
+
+- Rooms Management: 3
+- Report / Booking Calendar: 2
+- Branding: 4
+- Messages: 2
+- Login, Logout & Security: 4
+- General Application Validation: 1
