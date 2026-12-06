@@ -1,1 +1,66 @@
+# Part 1 – Product Understanding
 
+## 1. User Roles and Access Control
+
+### Guest Checkout
+Unregistered visitors should be able to browse available rooms and complete a booking without creating an account, provided they enter valid contact details, including email and phone number.
+
+### Role Separation
+Receptionists should have access to daily booking schedules and check-in/check-out updates. Only administrators should be permitted to modify room pricing, taxes, and user permissions.
+
+## 2. Booking and Inventory Logic
+
+### Real-Time Inventory Locking
+When a customer selects a room and proceeds to payment, the system should temporarily reserve the room inventory for approximately 10–15 minutes to prevent simultaneous bookings.
+
+### Check-in and Check-out Times
+Standard hotel check-in and check-out times should apply globally unless specific room packages define different timings.
+
+## 3. Payments and Cancellations
+
+### Third-Party Payment Gateway
+Payments should be processed through an external PCI-DSS-compliant payment gateway, such as Stripe or Razorpay, rather than storing raw card details in the local database.
+
+### Automated Confirmations
+Every successful booking and cancellation should automatically trigger an email or SMS confirmation containing a unique booking reference ID.
+
+## 4. Compatibility and Performance
+
+### Responsive Design
+The website should function correctly across major desktop browsers, including Chrome, Safari, and Edge, as well as mobile browsers such as iOS Safari and Android Chrome.
+
+---
+
+# Questions for the Product Owner
+
+## 1. Inventory and Overbooking Rules
+
+1. What should happen if two users attempt to pay for the last available room simultaneously?
+2. How long should a temporary room reservation or inventory lock remain active?
+3. Will the website integrate with external channel managers such as Booking.com or Expedia in Phase 1, or will inventory be managed entirely through the admin panel?
+
+## 2. Pricing, Taxes and Discounts
+
+1. Are room prices fixed by season, or do they change dynamically based on occupancy, weekends, and length of stay?
+2. Can customers apply multiple discount codes or loyalty points to one booking?
+3. Should taxes such as GST/VAT be calculated on the original room price or the final discounted amount?
+
+## 3. Cancellations, Modifications and No-Shows
+
+1. Can registered users modify booking dates or upgrade rooms through their profiles?
+2. If a customer cancels after the free-cancellation period, should the cancellation fee and refund be calculated automatically?
+3. How should the system handle guests who neither cancel nor check in on their scheduled check-in date?
+
+## 4. Payment and Edge Cases
+
+1. If a payment fails or times out during a transaction, should the room immediately become available again?
+2. Will the system support a Reserve Now, Pay at Hotel option?
+3. If Pay at Hotel is supported, will customers need to provide credit card details to hold their reservations?
+
+---
+
+## Conclusion
+
+The assumptions and questions above identify important business rules, user permissions, booking workflows, payment scenarios, and potential edge cases.
+
+Clarifying these requirements with the product owner will help establish expected system behaviour and provide a strong foundation for effective functional, negative, integration, and exploratory testing.
