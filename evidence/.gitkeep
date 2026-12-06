@@ -1,1 +1,8 @@
-
+BUG_001 – Intermittent room image loading
+Needs investigation
+Field	Observation
+Failure rate	3 out of 10 attempts
+Failed state	Broken image icon
+Recovery	Image sometimes loads after refreshing
+Severity	Medium (provisional)
+Priority	P2 (provisional)
