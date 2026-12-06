@@ -1,14 +1,15 @@
-
-# Shady Meadows B&B – Admin Panel Testing
+# Shady Meadows B&B – Complete Test Cases
 
 **Project:** Restful Booker Platform Demo  
 **Application:** Shady Meadows B&B  
 **Testing Type:** Functional Testing, Validation Testing, UI/UX Testing, Security Testing  
 **Environment:** Web Application  
-**Tested By:** varun dev
+**Tested By:** varun dev  
 **Date:** 06/12/2026
 
 ---
+
+# PART 1: ADMIN PANEL TESTING
 
 ## MODULE 1: ROOMS MANAGEMENT
 
@@ -130,7 +131,7 @@
 7. Check whether the updated name is displayed.
 8. Visit the Front Page and verify the name.
 
-**Expected Result:** The updated B&B name should be saved successfully and displayed on the admin panel and front page.
+**Expected Result:** The updated B&B name should be saved successfully and displayed on the Admin Panel and Front Page.
 
 **Actual Result:** Changes to the B&B name are not reflected after clicking Submit.
 
@@ -357,38 +358,7 @@
 
 ---
 
-# ADDITIONAL UI/UX IMPROVEMENT SUGGESTIONS
-
-1. **Rooms:** Improve form validation, highlight mandatory fields, and display success/error notifications.
-2. **Booking Calendar:** Highlight today's date clearly and improve booking visibility.
-3. **Branding:** Add a live preview for the B&B name and logo before saving.
-4. **Messages:** Introduce a modern message layout with a message preview panel, unread indicators, smooth transitions, and delete confirmation.
-5. **Login & Security:** Improve the login page, provide a change-password feature, and add secure session handling.
-6. **Overall Admin Panel:** Use consistent buttons, spacing, typography, loading indicators, toast notifications, and responsive layouts.
-
----
-
-# SUMMARY
-
-**Total Test Cases: 16**
-
-- Rooms Management: 3
-- Report / Booking Calendar: 2
-- Branding: 4
-- Messages: 2
-- Login, Logout & Security: 4
-- General Application Validation: 1
-
-# Shady Meadows B&B – Visitor / Customer Website Testing
-
-**Project:** Restful Booker Platform Demo  
-**Application:** Shady Meadows B&B  
-**Testing Type:** Functional Testing, Validation Testing, UI/UX Testing  
-**Environment:** Web Application  
-**Tested By:** varun dev  
-**Date:** 06/12/2026
-
----
+# PART 2: VISITOR / CUSTOMER WEBSITE TESTING
 
 ## MODULE 1: HOME PAGE & AMENITIES
 
@@ -493,44 +463,6 @@
 
 ---
 
-# SUMMARY – PART 1
-
-**Total Test Cases: 4**
-
-- Home Page & Amenities: 1
-- Room Search & Availability: 2
-- Booking Form & Validation: 1
-
-**Observed Issues:**
-1. Amenities option does not navigate or display hotel facilities.
-2. Search interface needs better date selection.
-3. Adult and children guest selection should be available.
-4. Phone number country code requirements and validation need improvement.
-### TC_021 – Verify payment process after booking submission
-
-**Test Scenario:** Check whether the application displays the appropriate payment process after a customer submits a room booking.
-
-**Test Steps:**
-1. Open the Shady Meadows B&B Front Page.
-2. Select an available room.
-3. Click Book Now.
-4. Enter valid customer details.
-5. Enter valid check-in and check-out dates.
-6. Submit the booking form.
-7. Observe whether the application redirects to a payment page or displays payment options.
-8. Check whether the booking is confirmed without completing a payment.
-
-**Expected Result:**
-- If online payment is required, the application should redirect the customer to a secure payment gateway.
-- Available payment methods should be clearly displayed.
-- The customer should receive an appropriate payment confirmation after successful payment.
-- If payment is not required, the application should clearly explain the booking and payment arrangements.
-
-**Actual Result:** The booking is created successfully, but no payment page or payment options are displayed after submitting the booking form.
-
-**Status:** NEEDS VERIFICATION
-
-**Note:** Confirm with the product owner whether online payment is mandatory or whether the application supports booking without immediate payment.
 ### TC_021 – Verify payment process after successful booking
 
 **Test Scenario:** Check whether payment options are displayed after a customer successfully submits a booking.
@@ -555,6 +487,9 @@
 **Status:** NEEDS VERIFICATION
 
 **Note:** Confirm whether online payment is required according to the product requirements.
+
+---
+
 ### TC_022 – Verify booking confirmation details
 
 **Test Scenario:** Verify whether the booking success message provides sufficient confirmation details to the customer.
@@ -567,12 +502,17 @@
 5. Observe the success message.
 
 **Expected Result:**
+
 The application should display a clear booking confirmation with a unique booking reference number and relevant booking details.
 
 **Actual Result:**
+
 The application displays a success message, but no booking reference number or detailed booking confirmation is displayed.
 
 **Status:** NEEDS VERIFICATION
+
+---
+
 ### TC_023 – Verify booking synchronization between website and Admin Panel
 
 **Test Scenario:** Verify whether a booking created through the public website is reflected in the Admin Panel booking calendar.
@@ -588,18 +528,22 @@ The application displays a success message, but no booking reference number or d
 8. Check whether the newly created booking is displayed.
 
 **Expected Result:**
+
 The booking created through the public website should be successfully saved and displayed in the Admin Panel booking calendar with the correct booking details.
 
 **Actual Result:**
+
 The booking is successfully created through the public website and is visible in the Admin Panel booking calendar.
 
 **Status:** PASS
+
+---
+
 ### TC_024 – Verify invalid booking date range validation
 
 **Test Scenario:** Verify whether the website prevents users from searching or booking when the check-out date is earlier than the check-in date.
 
 **Test Steps:**
-
 1. Open the public hotel website.
 2. Select Check-in date: 10 December 2026.
 3. Select Check-out date: 9 December 2026.
@@ -615,12 +559,39 @@ The website should prevent users from proceeding with an invalid date range and 
 Nothing happens when clicking Search or Book Now with an invalid date range.
 
 **Status:** FAIL
+
+---
+
+### TC_025 – Verify booking search with valid date range
+
+**Test Scenario:** Verify whether the website successfully searches for available rooms when users enter a valid check-in and check-out date range.
+
+**Test Steps:**
+1. Open the public hotel website.
+2. Select Check-in date: 10 December 2026.
+3. Select Check-out date: 11 December 2026.
+4. Select the number of adults and children, if available.
+5. Click Search or Book Now.
+6. Observe the website's response.
+7. Check whether available rooms are displayed.
+
+**Expected Result:**
+
+The website should accept the valid date range and display available rooms for the selected dates.
+
+**Actual Result:**
+
+The website successfully processes the valid date range and displays the available rooms.
+
+**Status:** PASS
+
+---
+
 ### TC_026 – Verify booking cancellation functionality
 
 **Test Scenario:** Verify whether an administrator can cancel an existing booking through the Admin Panel.
 
 **Test Steps:**
-
 1. Open the Admin Panel.
 2. Navigate to the Booking Calendar.
 3. Select an existing booking.
@@ -636,12 +607,14 @@ The Admin Panel should provide an option for authorized administrators to cancel
 No Cancel Booking option is available in the booking details.
 
 **Status:** NEEDS VERIFICATION
+
+---
+
 ### TC_027 – Verify booking details in Admin Panel
 
 **Test Scenario:** Verify whether all guest and booking information is correctly displayed in the Admin Panel.
 
 **Test Steps:**
-
 1. Open the Admin Panel.
 2. Navigate to the Booking Calendar.
 3. Select an existing booking.
@@ -657,12 +630,14 @@ All booking details should be correctly displayed in the Admin Panel.
 All booking details are displayed correctly in the Admin Panel.
 
 **Status:** PASS
+
+---
+
 ### TC_028 – Verify booking status in Admin Panel
 
 **Test Scenario:** Verify whether the Admin Panel displays the correct status for a newly created booking.
 
 **Test Steps:**
-
 1. Open the Admin Panel.
 2. Navigate to the Booking Calendar.
 3. Select the newly created booking.
@@ -678,12 +653,14 @@ The booking status should be correctly displayed as Confirmed after successful b
 The booking status is displayed as Confirmed in the Admin Panel.
 
 **Status:** PASS
+
+---
+
 ### TC_029 – Verify email address validation during booking
 
 **Test Scenario:** Verify whether the website validates the guest's email address before accepting a booking.
 
 **Test Steps:**
-
 1. Open the public hotel website.
 2. Select an available room.
 3. Enter the guest details.
@@ -701,12 +678,14 @@ The website should reject invalid email addresses and display an appropriate val
 The website accepts the invalid email address and successfully creates the booking.
 
 **Status:** FAIL
+
+---
+
 ### TC_030 – Verify mandatory guest name validation
 
 **Test Scenario:** Verify whether the website prevents users from submitting a booking without entering the guest name.
 
 **Test Steps:**
-
 1. Open the public hotel website.
 2. Select an available room.
 3. Leave the Guest Name field empty.
@@ -723,12 +702,14 @@ The website should prevent form submission and display a validation message indi
 The website displays a validation error when the Guest Name field is left empty.
 
 **Status:** PASS
+
+---
+
 ### TC_031 – Verify mandatory phone number validation
 
 **Test Scenario:** Verify whether the website prevents users from submitting a booking without entering a phone number.
 
 **Test Steps:**
-
 1. Open the public hotel website.
 2. Select an available room.
 3. Enter a valid guest name.
@@ -746,12 +727,14 @@ The website should prevent form submission and display a validation message indi
 The website displays a validation error when the phone number field is left empty.
 
 **Status:** PASS
+
+---
+
 ### TC_032 – Verify phone number length validation
 
 **Test Scenario:** Verify whether the website validates the minimum required length of a guest's phone number.
 
 **Test Steps:**
-
 1. Open the public hotel website.
 2. Select an available room.
 3. Enter a valid guest name.
@@ -769,12 +752,14 @@ The website should reject phone numbers that do not meet the required length and
 The website displays a validation error when an unusually short phone number is entered.
 
 **Status:** PASS
+
+---
+
 ### TC_033 – Verify phone number accepts only numeric characters
 
 **Test Scenario:** Verify whether the phone number field rejects alphabetic characters.
 
 **Test Steps:**
-
 1. Open the public hotel website.
 2. Select an available room.
 3. Enter a valid guest name.
@@ -792,12 +777,14 @@ The website should reject alphabetic characters in the phone number field and di
 The website displays a validation error when alphabetic characters are entered in the phone number field.
 
 **Status:** PASS
+
+---
+
 ### TC_034 – Verify maximum phone number length validation
 
 **Test Scenario:** Verify whether the website restricts phone numbers that exceed the permitted maximum length.
 
 **Test Steps:**
-
 1. Open the public hotel website.
 2. Select an available room.
 3. Enter a valid guest name.
@@ -814,14 +801,15 @@ The website should enforce the maximum permitted phone number length and reject 
 
 The website accepts a 20-digit phone number and successfully creates the booking.
 
-
 **Status:** FAIL
+
+---
+
 ### TC_035 – Verify special character validation in phone number field
 
 **Test Scenario:** Verify whether the website rejects special characters entered in the phone number field.
 
 **Test Steps:**
-
 1. Open the public hotel website.
 2. Select an available room.
 3. Enter a valid guest name.
@@ -839,3 +827,44 @@ The website should reject invalid special characters in the phone number field a
 The website accepts special characters in the phone number field and successfully creates the booking.
 
 **Status:** FAIL
+
+---
+
+# FINAL TEST SUMMARY
+
+## Admin Panel Testing
+
+**Total Test Cases: 16**
+
+| Module | Test Cases |
+|---|---:|
+| Rooms Management | 3 |
+| Report / Booking Calendar | 2 |
+| Branding | 4 |
+| Messages | 2 |
+| Login, Logout & Security | 4 |
+| General Application Validation | 1 |
+| **Total** | **16** |
+
+## Visitor Website Testing
+
+**Total Test Cases: 19**
+
+| Module | Test Cases |
+|---|---:|
+| Home Page & Amenities | 1 |
+| Room Search & Availability | 2 |
+| Booking Form & Validation | 16 |
+| **Total** | **19** |
+
+## Overall Summary
+
+**Total Test Cases: 35**
+
+- Admin Panel: 16
+- Visitor Website: 19
+- Test Case IDs: TC_001 to TC_035
+
+**Testing Status:** Functional testing, validation testing, UI/UX testing, and security testing completed for the documented scenarios.
+
+**Note:** NEEDS VERIFICATION and NEEDS IMPROVEMENT cases require further review before final sign-off.
