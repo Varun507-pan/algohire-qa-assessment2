@@ -1,0 +1,7 @@
+invalid-login test worked exactly as expected.
+Detail	Result
+Method	POST
+Endpoint	/auth
+Status	200 OK
+Response	Bad credentials
+Result	Passed
