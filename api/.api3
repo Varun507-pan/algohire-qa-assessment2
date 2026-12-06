@@ -1,0 +1,7 @@
+Detail	Result
+Method	GET
+Endpoint	/booking/1
+Status	200 OK
+Response	Booking details in JSON
+Response time	684 ms
+Result	Passed
