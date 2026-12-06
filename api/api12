@@ -1,0 +1,21 @@
+### API Test 12 – Missing Authentication Token
+
+- **Test ID:** API-12
+- **Method:** PATCH
+- **Endpoint:** `/booking/1`
+- **Test Type:** Negative / Authentication
+- **Authentication:** No token provided
+- **Expected Status:** 403 Forbidden
+- **Actual Status:** 403 Forbidden
+- **Response:** Forbidden
+- **Result:** PASS
+
+**Test Steps:**
+1. Open Postman.
+2. Select PATCH method.
+3. Enter `/booking/1`.
+4. Set Authorization to No Auth.
+5. Do not provide a Cookie or authentication token.
+6. Send the request.
+
+**Conclusion:** The API correctly rejected the booking update request when no authentication token was provided.
