@@ -531,3 +531,311 @@
 **Status:** NEEDS VERIFICATION
 
 **Note:** Confirm with the product owner whether online payment is mandatory or whether the application supports booking without immediate payment.
+### TC_021 – Verify payment process after successful booking
+
+**Test Scenario:** Check whether payment options are displayed after a customer successfully submits a booking.
+
+**Test Steps:**
+1. Open the Shady Meadows B&B Front Page.
+2. Select an available room.
+3. Click Book Now.
+4. Enter valid customer details.
+5. Enter valid check-in and check-out dates.
+6. Submit the booking form.
+7. Observe the success message.
+8. Check whether payment options or a payment gateway are displayed.
+
+**Expected Result:**
+- The application should clearly explain the payment process after booking.
+- If online payment is required, payment options should be displayed.
+- If payment is not required immediately, the application should clearly communicate when and how payment will be collected.
+
+**Actual Result:** The application displays a success message and creates the booking, but does not display any payment options or payment gateway.
+
+**Status:** NEEDS VERIFICATION
+
+**Note:** Confirm whether online payment is required according to the product requirements.
+### TC_022 – Verify booking confirmation details
+
+**Test Scenario:** Verify whether the booking success message provides sufficient confirmation details to the customer.
+
+**Test Steps:**
+1. Open the hotel website.
+2. Select an available room.
+3. Enter valid booking details.
+4. Submit the booking form.
+5. Observe the success message.
+
+**Expected Result:**
+The application should display a clear booking confirmation with a unique booking reference number and relevant booking details.
+
+**Actual Result:**
+The application displays a success message, but no booking reference number or detailed booking confirmation is displayed.
+
+**Status:** NEEDS VERIFICATION
+### TC_023 – Verify booking synchronization between website and Admin Panel
+
+**Test Scenario:** Verify whether a booking created through the public website is reflected in the Admin Panel booking calendar.
+
+**Test Steps:**
+1. Open the public hotel website.
+2. Select an available room.
+3. Enter valid guest details and booking dates.
+4. Submit the booking form.
+5. Observe the booking success message.
+6. Log in to the Admin Panel.
+7. Navigate to the Booking Calendar.
+8. Check whether the newly created booking is displayed.
+
+**Expected Result:**
+The booking created through the public website should be successfully saved and displayed in the Admin Panel booking calendar with the correct booking details.
+
+**Actual Result:**
+The booking is successfully created through the public website and is visible in the Admin Panel booking calendar.
+
+**Status:** PASS
+### TC_024 – Verify invalid booking date range validation
+
+**Test Scenario:** Verify whether the website prevents users from searching or booking when the check-out date is earlier than the check-in date.
+
+**Test Steps:**
+
+1. Open the public hotel website.
+2. Select Check-in date: 10 December 2026.
+3. Select Check-out date: 9 December 2026.
+4. Click Search or Book Now.
+5. Observe the website's response.
+
+**Expected Result:**
+
+The website should prevent users from proceeding with an invalid date range and display a clear validation message indicating that the check-out date must be later than the check-in date.
+
+**Actual Result:**
+
+Nothing happens when clicking Search or Book Now with an invalid date range.
+
+**Status:** FAIL
+### TC_026 – Verify booking cancellation functionality
+
+**Test Scenario:** Verify whether an administrator can cancel an existing booking through the Admin Panel.
+
+**Test Steps:**
+
+1. Open the Admin Panel.
+2. Navigate to the Booking Calendar.
+3. Select an existing booking.
+4. Open the booking details.
+5. Check whether a Cancel Booking option is available.
+
+**Expected Result:**
+
+The Admin Panel should provide an option for authorized administrators to cancel an existing booking and update its status to Cancelled.
+
+**Actual Result:**
+
+No Cancel Booking option is available in the booking details.
+
+**Status:** NEEDS VERIFICATION
+### TC_027 – Verify booking details in Admin Panel
+
+**Test Scenario:** Verify whether all guest and booking information is correctly displayed in the Admin Panel.
+
+**Test Steps:**
+
+1. Open the Admin Panel.
+2. Navigate to the Booking Calendar.
+3. Select an existing booking.
+4. Open the booking details.
+5. Verify the guest name, phone number, email address, check-in date, check-out date, room details, and number of guests.
+
+**Expected Result:**
+
+All booking details should be correctly displayed in the Admin Panel.
+
+**Actual Result:**
+
+All booking details are displayed correctly in the Admin Panel.
+
+**Status:** PASS
+### TC_028 – Verify booking status in Admin Panel
+
+**Test Scenario:** Verify whether the Admin Panel displays the correct status for a newly created booking.
+
+**Test Steps:**
+
+1. Open the Admin Panel.
+2. Navigate to the Booking Calendar.
+3. Select the newly created booking.
+4. Open the booking details.
+5. Check the booking status.
+
+**Expected Result:**
+
+The booking status should be correctly displayed as Confirmed after successful booking creation.
+
+**Actual Result:**
+
+The booking status is displayed as Confirmed in the Admin Panel.
+
+**Status:** PASS
+### TC_029 – Verify email address validation during booking
+
+**Test Scenario:** Verify whether the website validates the guest's email address before accepting a booking.
+
+**Test Steps:**
+
+1. Open the public hotel website.
+2. Select an available room.
+3. Enter the guest details.
+4. Enter an invalid email address (e.g., test@invalid).
+5. Fill in all remaining required fields.
+6. Submit the booking form.
+7. Observe whether the booking is accepted.
+
+**Expected Result:**
+
+The website should reject invalid email addresses and display an appropriate validation message. The booking should not be created until a valid email address is entered.
+
+**Actual Result:**
+
+The website accepts the invalid email address and successfully creates the booking.
+
+**Status:** FAIL
+### TC_030 – Verify mandatory guest name validation
+
+**Test Scenario:** Verify whether the website prevents users from submitting a booking without entering the guest name.
+
+**Test Steps:**
+
+1. Open the public hotel website.
+2. Select an available room.
+3. Leave the Guest Name field empty.
+4. Enter valid information in all other required fields.
+5. Submit the booking form.
+6. Observe the website's response.
+
+**Expected Result:**
+
+The website should prevent form submission and display a validation message indicating that the guest name is required.
+
+**Actual Result:**
+
+The website displays a validation error when the Guest Name field is left empty.
+
+**Status:** PASS
+### TC_031 – Verify mandatory phone number validation
+
+**Test Scenario:** Verify whether the website prevents users from submitting a booking without entering a phone number.
+
+**Test Steps:**
+
+1. Open the public hotel website.
+2. Select an available room.
+3. Enter a valid guest name.
+4. Leave the phone number field empty.
+5. Fill in all other required fields.
+6. Submit the booking form.
+7. Observe the website's response.
+
+**Expected Result:**
+
+The website should prevent form submission and display a validation message indicating that the phone number is required.
+
+**Actual Result:**
+
+The website displays a validation error when the phone number field is left empty.
+
+**Status:** PASS
+### TC_032 – Verify phone number length validation
+
+**Test Scenario:** Verify whether the website validates the minimum required length of a guest's phone number.
+
+**Test Steps:**
+
+1. Open the public hotel website.
+2. Select an available room.
+3. Enter a valid guest name.
+4. Enter an unusually short phone number (e.g., 123).
+5. Fill in all remaining required fields.
+6. Submit the booking form.
+7. Observe the website's response.
+
+**Expected Result:**
+
+The website should reject phone numbers that do not meet the required length and display an appropriate validation message.
+
+**Actual Result:**
+
+The website displays a validation error when an unusually short phone number is entered.
+
+**Status:** PASS
+### TC_033 – Verify phone number accepts only numeric characters
+
+**Test Scenario:** Verify whether the phone number field rejects alphabetic characters.
+
+**Test Steps:**
+
+1. Open the public hotel website.
+2. Select an available room.
+3. Enter a valid guest name.
+4. Enter alphabetic characters in the phone number field (e.g., abcdefghij).
+5. Fill in all remaining required fields.
+6. Submit the booking form.
+7. Observe the website's response.
+
+**Expected Result:**
+
+The website should reject alphabetic characters in the phone number field and display an appropriate validation message.
+
+**Actual Result:**
+
+The website displays a validation error when alphabetic characters are entered in the phone number field.
+
+**Status:** PASS
+### TC_034 – Verify maximum phone number length validation
+
+**Test Scenario:** Verify whether the website restricts phone numbers that exceed the permitted maximum length.
+
+**Test Steps:**
+
+1. Open the public hotel website.
+2. Select an available room.
+3. Enter a valid guest name.
+4. Enter a phone number containing 20 digits.
+5. Fill in all remaining required fields.
+6. Submit the booking form.
+7. Observe the website's response.
+
+**Expected Result:**
+
+The website should enforce the maximum permitted phone number length and reject phone numbers exceeding the allowed limit.
+
+**Actual Result:**
+
+The website accepts a 20-digit phone number and successfully creates the booking.
+
+
+**Status:** FAIL
+### TC_035 – Verify special character validation in phone number field
+
+**Test Scenario:** Verify whether the website rejects special characters entered in the phone number field.
+
+**Test Steps:**
+
+1. Open the public hotel website.
+2. Select an available room.
+3. Enter a valid guest name.
+4. Enter special characters in the phone number field (e.g., @@@###$$$).
+5. Fill in all remaining required fields.
+6. Submit the booking form.
+7. Observe the website's response.
+
+**Expected Result:**
+
+The website should reject invalid special characters in the phone number field and display an appropriate validation message.
+
+**Actual Result:**
+
+The website accepts special characters in the phone number field and successfully creates the booking.
+
+**Status:** FAIL
