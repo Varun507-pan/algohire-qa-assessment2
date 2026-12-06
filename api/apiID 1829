@@ -1,0 +1,9 @@
+Detail	Result
+Method	GET
+Endpoint	/booking/1829
+Status	200 OK
+Guest	VarunTest QA
+Price	500
+Check-in	2027-01-10
+Check-out	2027-01-12
+Result	Passed
