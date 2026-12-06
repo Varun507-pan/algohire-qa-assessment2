@@ -1,0 +1,7 @@
+Detail	   Result
+Method    	GET
+Endpoint	  /booking
+Status    	200 OK
+Response	  JSON array of booking IDs
+Responsesize 	29.15 KB
+Result	       Passed
