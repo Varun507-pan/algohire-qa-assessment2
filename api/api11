@@ -1,0 +1,13 @@
+### API Test 11 – Invalid Authentication Token
+
+- **Test ID:** API-11
+- **Method:** PATCH
+- **Endpoint:** `/booking/1`
+- **Test Type:** Negative / Authentication
+- **Authentication:** Invalid token (`invalid123456`)
+- **Expected Result:** The API should reject the booking update because the authentication token is invalid.
+- **Actual Result:** The API returned `403 Forbidden`.
+- **HTTP Status Code:** 403
+- **Result:** PASS
+
+**Conclusion:** The API correctly rejected the booking update request when an invalid authentication token was provided.
