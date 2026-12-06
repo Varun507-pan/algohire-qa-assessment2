@@ -378,3 +378,131 @@
 - Messages: 2
 - Login, Logout & Security: 4
 - General Application Validation: 1
+
+# Shady Meadows B&B – Visitor / Customer Website Testing
+
+**Project:** Restful Booker Platform Demo  
+**Application:** Shady Meadows B&B  
+**Testing Type:** Functional Testing, Validation Testing, UI/UX Testing  
+**Environment:** Web Application  
+**Tested By:** varun dev  
+**Date:** 06/12/2026
+
+---
+
+## MODULE 1: HOME PAGE & AMENITIES
+
+### TC_017 – Verify Amenities navigation and information display
+
+**Test Scenario:** Check whether clicking the Amenities section navigates to the correct section and displays the hotel facilities.
+
+**Test Steps:**
+1. Open the Shady Meadows B&B Front Page.
+2. Locate the Amenities option in the navigation menu.
+3. Click Amenities.
+4. Observe whether the website navigates to the Amenities section.
+5. Check whether available hotel facilities are displayed.
+
+**Expected Result:**
+- Clicking Amenities should navigate to the Amenities section.
+- The website should display the facilities offered by the hotel.
+- Information should be clearly presented with suitable icons, images or descriptions.
+
+**Actual Result:** Clicking the Amenities option does not navigate to another section or display information about the hotel's facilities.
+
+**Status:** FAIL
+
+---
+
+## MODULE 2: ROOM SEARCH & AVAILABILITY
+
+### TC_018 – Verify calendar icon and date selection in room search
+
+**Test Scenario:** Check whether users can easily identify and select check-in and check-out dates using a calendar interface.
+
+**Test Steps:**
+1. Open the Front Page.
+2. Locate the Check Availability / Search section.
+3. Inspect the check-in and check-out date fields.
+4. Check whether calendar icons are displayed.
+5. Try selecting dates using the available controls.
+
+**Expected Result:**
+- Both date fields should have clearly visible calendar icons.
+- Clicking the date fields should open a calendar date picker.
+- Users should be able to select check-in and check-out dates easily.
+- Past dates should not be selectable.
+- Check-out should be later than check-in.
+
+**Actual Result:** The date search interface needs improvement with clearly visible calendar icons and an intuitive date-selection experience.
+
+**Status:** NEEDS IMPROVEMENT
+
+---
+
+### TC_019 – Verify adult and children guest selection
+
+**Test Scenario:** Check whether users can select the number of adults and children before searching for available rooms.
+
+**Test Steps:**
+1. Open the Front Page.
+2. Locate the Check Availability / Search section.
+3. Check whether adult and children selection options are available.
+4. Try selecting the number of adults.
+5. Try selecting the number of children.
+6. Search for available rooms.
+
+**Expected Result:**
+- Users should be able to select the number of adults and children.
+- Guest counts should have easy-to-use increment and decrement controls.
+- The selected guest count should be considered when searching for available rooms.
+- The system should prevent invalid guest counts.
+
+**Actual Result:** The search interface needs an adult and children selection option to make the booking process more convenient.
+
+**Status:** NEEDS IMPROVEMENT
+
+---
+
+## MODULE 3: BOOKING FORM & VALIDATION
+
+### TC_020 – Verify phone number country code and validation
+
+**Test Scenario:** Check whether the booking form clearly indicates the required phone number format and validates the country code.
+
+**Test Steps:**
+1. Open the Front Page.
+2. Click Book Now.
+3. Navigate to the booking form.
+4. Locate the phone number field.
+5. Enter a phone number without the +91 country code.
+6. Submit the booking form.
+7. Observe whether an appropriate validation message is displayed.
+8. Repeat the test using a valid phone number with the +91 country code.
+
+**Expected Result:**
+- The phone number field should clearly indicate the required country code.
+- The system should provide a country code selector or a clearly displayed default country code (+91, if India is the supported default).
+- Invalid phone numbers should be rejected.
+- Clear validation messages should explain the required phone number format.
+- Valid phone numbers should be accepted.
+
+**Actual Result:** The booking form requires the +91 country code, but the required format is not clearly indicated and an appropriate validation error is not displayed when the country code is missing.
+
+**Status:** FAIL
+
+---
+
+# SUMMARY – PART 1
+
+**Total Test Cases: 4**
+
+- Home Page & Amenities: 1
+- Room Search & Availability: 2
+- Booking Form & Validation: 1
+
+**Observed Issues:**
+1. Amenities option does not navigate or display hotel facilities.
+2. Search interface needs better date selection.
+3. Adult and children guest selection should be available.
+4. Phone number country code requirements and validation need improvement.
