@@ -506,3 +506,28 @@
 2. Search interface needs better date selection.
 3. Adult and children guest selection should be available.
 4. Phone number country code requirements and validation need improvement.
+### TC_021 – Verify payment process after booking submission
+
+**Test Scenario:** Check whether the application displays the appropriate payment process after a customer submits a room booking.
+
+**Test Steps:**
+1. Open the Shady Meadows B&B Front Page.
+2. Select an available room.
+3. Click Book Now.
+4. Enter valid customer details.
+5. Enter valid check-in and check-out dates.
+6. Submit the booking form.
+7. Observe whether the application redirects to a payment page or displays payment options.
+8. Check whether the booking is confirmed without completing a payment.
+
+**Expected Result:**
+- If online payment is required, the application should redirect the customer to a secure payment gateway.
+- Available payment methods should be clearly displayed.
+- The customer should receive an appropriate payment confirmation after successful payment.
+- If payment is not required, the application should clearly explain the booking and payment arrangements.
+
+**Actual Result:** The booking is created successfully, but no payment page or payment options are displayed after submitting the booking form.
+
+**Status:** NEEDS VERIFICATION
+
+**Note:** Confirm with the product owner whether online payment is mandatory or whether the application supports booking without immediate payment.
