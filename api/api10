@@ -1,0 +1,27 @@
+### API Test 10 – Retrieve Non-Existent Booking
+
+| Detail | Result |
+|---|---|
+| Test ID | API-10 |
+| Test Name | Retrieve Non-Existent Booking |
+| Method | GET |
+| Endpoint | `/booking/99999999` |
+| Test Type | Negative |
+| Expected Status | 404 Not Found |
+| Actual Status | 404 Not Found |
+| Response | Booking not found |
+| Result | PASS |
+
+**Test Steps:**
+1. Open Postman.
+2. Create a GET request.
+3. Enter `/booking/99999999`.
+4. Select No Auth.
+5. Click Send.
+6. Verify the response status.
+
+**Expected Result:** The API should return 404 Not Found because the requested booking ID does not exist.
+
+**Actual Result:** The API returned 404 Not Found.
+
+**Conclusion:** The API correctly handled the request for a non-existent booking ID.
