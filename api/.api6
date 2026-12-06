@@ -1,0 +1,10 @@
+booking ID 1829 was successfully created.
+Detail	Result
+Method	POST
+Endpoint	/booking
+Status	200 OK
+Booking ID	1829
+Guest	VarunTest QA
+Total price	500
+Deposit paid	true
+Result	Passed
